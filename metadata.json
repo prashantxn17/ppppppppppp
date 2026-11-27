@@ -1,0 +1,6 @@
+{
+  "name": "CampusNotes",
+  "description": "Smart College Learning & Resource Sharing Platform for notes, assignments, PYQs, and practical files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
